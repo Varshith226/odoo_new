@@ -14,6 +14,9 @@ import SubscriptionList from './pages/admin/SubscriptionList';
 import SubscriptionDetail from './pages/admin/SubscriptionDetail';
 import Reporting from './pages/admin/Reporting'; // NEW
 import Configuration from './pages/admin/Configuration'; // NEW
+import DiscountList from './pages/admin/DiscountList'; // NEW
+import DiscountForm from './pages/admin/DiscountForm'; // NEW
+import PaymentList from './pages/admin/PaymentList';   // NEW
 
 // Portal Pages
 import PortalHome from './pages/portal/PortalHome';
@@ -49,6 +52,9 @@ export default function App() {
             <Route path="subscriptions/:id" element={<SubscriptionDetail />} />
             <Route path="reporting" element={<Reporting />} />
             <Route path="configuration" element={<Configuration />} />
+            <Route path="discounts" element={<DiscountList />} />
+            <Route path="discounts/new" element={<DiscountForm />} />
+            <Route path="payments" element={<PaymentList />} />
           </Route>
 
           {/* Portal Routes */}

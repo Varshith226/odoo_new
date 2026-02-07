@@ -11,4 +11,5 @@ export function handleSignup(password) {
   return { ok: true };
 }
 
-export default { validatePassword, handleSignup };
+const SignupUtils = { validatePassword, handleSignup };
+export default SignupUtils;

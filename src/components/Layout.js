@@ -3,7 +3,7 @@ import { Outlet, Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { 
   LayoutDashboard, ShoppingCart, FileText, Package, LogOut, 
-  BarChart, Settings, ShoppingBag, CreditCard 
+  BarChart, Settings, ShoppingBag, CreditCard, Tag
 } from 'lucide-react';
 
 export default function Layout({ type = 'admin' }) {
@@ -18,6 +18,8 @@ export default function Layout({ type = 'admin' }) {
     { path: '/app/subscriptions', label: 'Subscriptions', icon: FileText },
     { path: '/app/reporting', label: 'Reporting', icon: BarChart },
     { path: '/app/configuration', label: 'Configuration', icon: Settings },
+    { path: '/app/discounts', label: 'Discounts', icon: Tag },
+    { path: '/app/payments', label: 'Payments', icon: CreditCard },
   ];
 
   // Portal Navigation (Updated based on summary)
